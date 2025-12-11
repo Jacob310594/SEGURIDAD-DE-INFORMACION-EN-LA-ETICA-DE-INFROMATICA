@@ -347,11 +347,10 @@ section {
 
 /* --- ¡IMPORTANTE! Aquí debes poner tus imágenes --- */
 /* Imágenes de fondo sobre tecnología. Reemplaza con tus propias imágenes si lo deseas. */
-.bg-slideshow span:nth-child(1) { background-image: url("https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"); }
-.bg-slideshow span:nth-child(2) { background-image: url("https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"); animation-delay: 6s; }
-.bg-slideshow span:nth-child(3) { background-image: url("https://images.pexels.com/photos/340152/pexels-photo-340152.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"); animation-delay: 12s; }
-.bg-slideshow span:nth-child(4) { background-image: url("https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"); animation-delay: 18s; }
-.bg-slideshow span:nth-child(5) { background-image: url("https://images.pexels.com/photos/3861964/pexels-photo-3861964.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"); animation-delay: 24s; }
+.bg-slideshow span:nth-child(1) { background-image: url("fondo1.webp"); }
+.bg-slideshow span:nth-child(2) { background-image: url("fondo2.jpg"); animation-delay: 6s; }
+.bg-slideshow span:nth-child(3) { background-image: url("fondo3.webp"); animation-delay: 12s; }
+
 
 @keyframes imageAnimation { 
     0% { opacity: 0; animation-timing-function: ease-in; }
